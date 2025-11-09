@@ -46,11 +46,11 @@
           </li>
           <li class="form-list_item">
             <label for="textTop">Введите текст сверху</label>
-            <input class="input_text" type="text" placeholder="Введите текст" name="textTop">
+            <input class="input_text" type="text" placeholder="Введите текст" name="textTop" value="{{text_top}}">
           </li>
           <li class="form-list_item">
             <label for="textBottom">Введите текст снизу</label>
-            <input class="input_text" type="text" placeholder="Введите текст" name="textBottom">
+            <input class="input_text" type="text" placeholder="Введите текст" name="textBottom" value="{{text_bottom}}">
           </li>
           <li class="form-list_item">
             <label for="color-selector">Цвет текста</label>
@@ -66,11 +66,11 @@
           </li>
           <li class="form-list_item">
             <label for="textTop_y">Введите расположение вверхнего текста по Y</label>
-            <input class="input_text" id="textTop_y" type="text" placeholder="Введите текст" name="textTop_y">
+            <input class="input_text" id="textTop_y" type="text" placeholder="Введите текст" name="textTop_y" value="{{text_top_y}}">
           </li>
           <li class="form-list_item">
             <label for="textBottom_y">Введите расположение нижнего текста по Y</label>
-            <input class="input_text" id="textBottom_y" type="text" placeholder="Введите текст" name="textBottom_y">
+            <input class="input_text" id="textBottom_y" type="text" placeholder="Введите текст" name="textBottom_y" value="{{text_bottom_y}}">
           </li>
           <button type="submit">Выбрать</button>
         </ul>
@@ -78,13 +78,13 @@
     </div>
     <div class="meme-block" id="memeBlock">
       
-      <p class="text_top" style="color: {{color_selector}}; top: {{textTop_y}}">
+      <p class="text_top" style="color: {{color_selector}}; top: {{text_top_y}}px">
         {{text_top}}
       </p>
 
       <img class="meme" src="{{ url_for('serve_images', path=selected_image) }}" alt="{{ selected_image }}">
 
-      <p class="text_bottom" style="color: {{color_selector}}; top: {{textBottom_y}}">
+      <p class="text_bottom" style="color: {{color_selector}}; top: {{text_bottom_y}}px">
         {{text_bottom}}
       </p>
     </div>

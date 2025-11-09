@@ -12,13 +12,13 @@ def index():
         selected_image = request.form.get('image-selector')
 
         # Задание №2.Получаем текст
-        textTop = request.form.get('textTop')
-        textBottom = request.form.get('textBottom')
+        text_top = request.form.get('textTop')
+        text_bottom = request.form.get('textBottom')
         
 
         # Задание №3. Получаем расположение текста
-        textTop_y = request.form.get('textTop_y')
-        textBottom_y = request.form.get('textBottom_y')
+        text_top_y = request.form.get('textTop_y')
+        text_bottom_y = request.form.get('textBottom_y')
 
         # Задание №3. Получаем цвет текста
         color_selector = request.form.get('color-selector')
@@ -28,16 +28,16 @@ def index():
                                 selected_image=selected_image, 
 
                                 # Задание №2. Отображаем текст
-                                textTop=textTop,
-                                textBottom=textBottom,
+                                text_top=text_top,
+                                text_bottom=text_bottom,
                                 
 
                                 # Задание №3. Отображаем цвет 
                                 color_selector=color_selector,
                                 
                                 #Задание №3. Отоброжаем расположение текста
-                                textTop_y=textTop_y,
-                                textBottom_y=textBottom_y
+                                text_top_y=text_top_y,
+                                text_bottom_y=text_bottom_y
                                 )
     else:
         # отображаем первое изображение по умолчанию
